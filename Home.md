@@ -2,5 +2,5 @@
 
 ## develop
 
-* Small code changes to make the code more readable.
+* Small changes to make the code more readable.
 * Tests.
