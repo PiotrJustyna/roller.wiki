@@ -46,6 +46,29 @@ $ roller -n5 "1d4"
 2
 3
 ```
+
+## Build
+
+### Code
+
+#### Windows
+
+```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Roller.hs```
+
+#### Linux
+
+```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Roller.hs -o roller```
+
+### Tests
+
+#### Windows
+
+```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Tests\TypesTests.hs```
+
+#### Linux
+
+```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Tests/TypesTests.hs -o typestests```
+
 ## Current development
 
 Any changes made in the project are originating from the ```develop``` branch. My current focus is:
