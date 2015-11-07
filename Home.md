@@ -53,21 +53,21 @@ $ roller -n5 "1d4"
 
 #### Windows
 
-```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Roller.hs```
+```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Roller.hs -o bin\roller.exe```
 
 #### Linux
 
-```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Roller.hs -o roller```
+```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Roller.hs -o bin/roller```
 
 ### Tests
 
 #### Windows
 
-```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Tests\TypesTests.hs```
+```ghc -package-db=.cabal-sandbox\x86_64-windows-ghc-7.8.3-packages.conf.d Tests\TypesTests.hs -o bin\typestests.exe```
 
 #### Linux
 
-```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Tests/TypesTests.hs -o typestests```
+```ghc -package-db=.cabal-sandbox/x86_64-linux-ghc-7.8.3-packages.conf.d Tests/TypesTests.hs -o bin/typestests```
 
 ## Current development
 
